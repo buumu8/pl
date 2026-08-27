@@ -67,7 +67,7 @@ const styles = {
   },
 
   input: {
-    width: "100%",
+    width: "90%",
     padding: 12,
     marginTop: 10,
     marginBottom: 10,
@@ -78,6 +78,7 @@ const styles = {
   button: {
     padding: "10px 16px",
     cursor: "pointer",
+    borderRadius: 6,
   },
 
   error: {
